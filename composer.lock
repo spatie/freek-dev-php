@@ -9177,16 +9177,16 @@
         },
         {
             "name": "spatie/laravel-medialibrary",
-            "version": "11.23.12",
+            "version": "11.23.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-medialibrary.git",
-                "reference": "eb5bc0bb3532ebe82d180320af4c270cfbb367fc"
+                "reference": "1a38ea7eeb6dc089eec575eaaf04e43f37284839"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-medialibrary/zipball/eb5bc0bb3532ebe82d180320af4c270cfbb367fc",
-                "reference": "eb5bc0bb3532ebe82d180320af4c270cfbb367fc",
+                "url": "https://api.github.com/repos/spatie/laravel-medialibrary/zipball/1a38ea7eeb6dc089eec575eaaf04e43f37284839",
+                "reference": "1a38ea7eeb6dc089eec575eaaf04e43f37284839",
                 "shasum": ""
             },
             "require": {
@@ -9271,7 +9271,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/laravel-medialibrary/issues",
-                "source": "https://github.com/spatie/laravel-medialibrary/tree/11.23.12"
+                "source": "https://github.com/spatie/laravel-medialibrary/tree/11.23.15"
             },
             "funding": [
                 {
@@ -9283,7 +9283,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-06T09:26:36+00:00"
+            "time": "2026-11-30T18:39:51+00:00"
         },
         {
             "name": "spatie/laravel-menu",
